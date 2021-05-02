@@ -1,6 +1,6 @@
 Installation of CamoDroid should be pretty straightforward. The following section provides a step-by-step guide for installing and running CamoDroid.
 
-1- Install an Android Emulator (I suggest [GenyMotion](https://www.genymotion.com/)) and [Android Debug Bridge](https://developer.android.com/studio/command-line/adb/) (`adb`). Lunch Android emulator (you can use any version of Android). In case you have Android Studio on your system, you should have both installed already. Make sure `adb` installation directory is added to your path variable (`adb` should be present in the list of commands in your terminal or command prompt). 
+1- Install an Android Emulator (I suggest [GenyMotion](https://www.genymotion.com/)) and [Android Debug Bridge](https://developer.android.com/studio/command-line/adb/) (`adb`). In case you have Android Studio on your system, you should have both installed already. Make sure `adb` installation directory is added to your path variable (`adb` should be present in the list of commands in your terminal or command prompt). Lunch Android emulator (you can use any version of Android).
 
 2- Install [frida-tools](https://frida.re/docs/installation/) on your computer, and [frida-server](https://frida.re/docs/android/) on your emulator. Make sure `frida-server` process is running on the emulator (using `adb shell "/data/local/tmp/frida-server &"`) 
 
