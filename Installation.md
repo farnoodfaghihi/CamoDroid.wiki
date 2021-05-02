@@ -4,5 +4,5 @@ Installation of CamoDroid should be pretty straightforward. The following sectio
 
 2- Install [frida-tools](https://frida.re/docs/installation/) on your computer, and [frida-server](https://frida.re/docs/android/) on your emulator. Once you are done copying frida-server to the emulator, make sure frida-server is running on the it (using `"adb shell /data/local/tmp/frida-server &"`) 
 
-3- Download CamoDroid and run it using the following command, where `com.example.application` is the package name of the Android application that you would like to analyze. Please note that the application with package name `com.example.application` needs to be installed on the device.
+3- Download CamoDroid and run it using the following command, where `com.example.application` is the package name of the Android application that you would like to analyze. Please note that the application with package name `com.example.application` needs to be installed on the device.\
 `frida -U -f com.example.application -l CamoDroid.js --no-pause`
