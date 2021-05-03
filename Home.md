@@ -16,4 +16,6 @@ Please do not forget to cite our work.
 ### CamoDroid: An Android Application Analysis Environment Resilient Against Sandbox Evasion
 
 # Disclaimer
-The software is provided under MIT Licencse.
+CamoDroid is licensed under the MIT license
+Copyright (c) 2021 Farnood Faghihi
+
