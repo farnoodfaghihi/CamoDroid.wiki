@@ -11,6 +11,8 @@ Installation of CamoDroid should be pretty straightforward. The following sectio
 
 5- All done, You should be able to see the logs in your terminal!
 
+
+
 In case you find CamoDroid useful, Please do not forget to cite our work! 
 
 Thanks!
