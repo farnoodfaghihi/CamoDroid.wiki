@@ -11,7 +11,7 @@ CamoDroid is an open-source and open-architecture Android application dynamic an
 # Installation
 For the installation manual and usage examples, please refer to the [Installation page](https://github.com/farnoodfaghihi/CamoDroid/wiki/Installation).
 
-# Scientific publication
+# Citation and Scientific publication
 Please do not forget to cite our work.
 ### CamoDroid: An Android Application Analysis Environment Resilient Against Sandbox Evasion
 
