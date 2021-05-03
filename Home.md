@@ -17,5 +17,6 @@ Please do not forget to cite our work.
 
 # Disclaimer
 CamoDroid is licensed under the MIT license
+
 Copyright (c) 2021 Farnood Faghihi
 
