@@ -6,8 +6,8 @@ Let us assume that you would like to analyze Android application with package na
 
 2- Install the application on the device using the command `adb install /path/to/your/apk/file`.
 
-3- Run Frida-server on your Android device using the command adb shell "/data/local/tmp/frida-server &"
+3- Run Frida-server on your Android device using the command adb shell `/data/local/tmp/frida-server &`.
 
-4- Start CamoDroid using the command 'frida -U -f com. example.application -l CamoDroid.js --no-pause'. 
+4- Start CamoDroid using the command `frida -U -f com. example.application -l CamoDroid.js --no-pause`. 
 
 5- All done, You should be able to see the logs (that look like the following in your terminal)!
