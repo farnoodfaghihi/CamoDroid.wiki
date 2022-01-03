@@ -4,7 +4,7 @@ Let us assume that you would like to analyze Android application with package na
 
 1- Open your terminal (or command line on windows), and `cd` into the directory containing CamoDroid's Source code (Camodroid.js).
 
-2- Install the application on the device using the command `adb install /path/to/your/apk/file`.
+2- Install the application to be analyzed on the device using the command `adb install /path/to/your/apk/file`.
 
 3- Run Frida-server on your Android device using the command `adb shell /data/local/tmp/frida-server &`.
 
