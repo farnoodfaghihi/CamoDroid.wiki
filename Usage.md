@@ -10,7 +10,7 @@ Let us assume that you would like to analyze Android application with package na
 
 4- Start CamoDroid using the command `frida -U -f com.example.application -l CamoDroid.js --no-pause`. 
 
-5- All done, you should be able to see the logs (that look like the following in your terminal)!
+5- All done, you should be able to see the logs of Sensitive APIs called by the application (like the following) in your terminal!
 
 ![](https://github.com/farnoodfaghihi/CamoDroid/blob/main/CamoDroid.png)
 
