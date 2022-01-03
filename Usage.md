@@ -12,3 +12,5 @@ Let us assume that you would like to analyze Android application with package na
 
 5- All done, You should be able to see the logs (that look like the following in your terminal)!
 
+![](https://github.com/farnoodfaghihi/CamoDroid/blob/main/CamoDroid.png)
+
