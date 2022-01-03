@@ -6,7 +6,4 @@ Installation of CamoDroid should be pretty straightforward. The following sectio
 
 3- Download user data from [here](https://queensuca-my.sharepoint.com/:u:/g/personal/18sffg_queensu_ca/ERhBgWVA425AoSPnZyXvi2QBJPMF1hzgVrG_KQnl3JFL_Q), decompress it, and upload it to a folder of your choice on the device. You can use `adb` to upload folders and files to your device (`adb push 5100Files "/sdcard/Download"` where `/sdcard/Download` is the folder where you would like the files to be uploaded to). In case you do not need to have user data in your sandbox, you can skip this step. 
 
-4- Download CamoDroid and run it using the following command. Please note that `com.example.application` is the package name of the Android application that you would like to analyze. \
-`frida -U -f com. example.application -l CamoDroid.js --no-pause`
-
-5- All done, You should be able to see the logs in your terminal!
+Your setup is complete at this point. You can learn how to use CamoDroid to analyze Android application in the [Usage page](https://github.com/farnoodfaghihi/CamoDroid/wiki/Usage).
