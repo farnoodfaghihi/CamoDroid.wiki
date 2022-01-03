@@ -2,7 +2,7 @@ After completing the installation phase, you can use CamoDroid in the following 
 
 Let us assume that you would like to analyze Android application with package name 'com.example.application'.
 
-1- Open your terminal (or command line on windows).
+1- Open your terminal (or command line on windows), and `cd` into the directory containing CamoDroid's Source code (Camodroid.js).
 
 2- Install the application on the device using the command `adb install /path/to/your/apk/file`.
 
