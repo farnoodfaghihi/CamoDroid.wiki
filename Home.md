@@ -17,6 +17,7 @@ After you have completed the [Installation](https://github.com/farnoodfaghihi/Ca
 
 # Citation and Scientific Publication
 Please do not forget to cite our work.
+
 Farnood Faghihi, Mohammad Zulkernine, and Steven Ding. “CamoDroid: An
 Android Application Analysis Environment Resilient Against Sandbox Evasion.” Journal of Systems Architecture - Special Issue on Dependability in IoT
 Systems/Apps/Tools and Applications, vol. 125, p. 102452, 2022.
